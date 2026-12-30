@@ -1,0 +1,21 @@
+.left, .right{
+    width: 100px;
+    height: 100px;
+    border: 2px solid rgb(82, 75, 90);
+}
+.left{
+    background: rgb(136, 97, 175);
+    padding: 25px;
+}
+.left:hover,
+.right:hover{
+    background-color: aqua;
+    font-size: 30px;
+}
+.right{
+    background-color: rgb(151, 98, 28);
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 25px;
+    padding-top: 20px;
+}
